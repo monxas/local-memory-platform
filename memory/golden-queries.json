@@ -1,0 +1,14 @@
+[
+  {
+    "query": "cloudflare tunnel 502 error",
+    "expected_path_contains_any": ["example-services", "MEMORY.md"],
+    "expected_content_contains_any": ["502", "cloudflared", "tunnel"],
+    "min_score": 0.2
+  },
+  {
+    "query": "docker compose media stack sonarr radarr",
+    "expected_path_contains_any": ["example-services"],
+    "expected_content_contains_any": ["Sonarr", "Radarr", "docker-compose"],
+    "min_score": 0.2
+  }
+]
